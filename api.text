@@ -1,0 +1,10 @@
+ user 
+ http://localhost:5000/api/user/list
+ http://localhost:5000/api/user/add
+
+ login 
+ http://localhost:5000/auth/user/login
+
+ post
+ http://localhost:5000/api/post/fatch_posts
+ http://localhost:5000/api/post/add_post

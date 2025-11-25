@@ -1,0 +1,6 @@
+2025-11-25 21:54:53 [info]: POST /add - User created: deepika@napwork.com
+2025-11-25 22:01:18 [warn]: POST /login - Incorrect password: deepak@example.com
+2025-11-25 22:01:49 [info]: POST /login - Login successful: deepika@napwork.com
+2025-11-25 22:12:27 [error]: POST /login - error: Jwt is not defined
+2025-11-25 22:13:22 [info]: POST /login - Login successful: deepika@napwork.com
+2025-11-25 22:20:43 [info]: GET /list - fetched 2 users
